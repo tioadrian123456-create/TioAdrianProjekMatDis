@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TioAdrMATH – Aritmetika Modulo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav id="navbar">
+    <a href="#beranda" class="nav-brand">
+      <div class="nav-logo">T</div>
+      <span class="nav-name">TioAdr<span>MATH</span></span>
+    </a>
+    <div class="nav-links">
+      <a href="#beranda" class="nav-link active">Beranda</a>
+      <a href="#materi" class="nav-link">Materi</a>
+      <a href="#kalkulator" class="nav-link">Kalkulator</a>
+    </div>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#beranda" class="mobile-link">Beranda</a>
+    <a href="#materi" class="mobile-link">Materi</a>
+    <a href="#kalkulator" class="mobile-link">Kalkulator</a>
+  </div>
+
+  <!-- ========== HERO (BERANDA) ========== -->
+  <section id="beranda" class="hero">
+    <div class="hero-content fade-in">
+      <div class="hero-badge">
+        <i class="fa-solid fa-circle-dot"></i>
+        Media Pembelajaran Matematika
+      </div>
+      <h1>
+        <span class="brand-highlight">TioAdrMATH</span><br>
+        Belajar Aritmetika<br>Modulo Secara Interaktif
+      </h1>
+      <p>Pahami konsep sisa pembagian, rumus dasar, dan terapkan langsung dengan kalkulator interaktif yang menampilkan langkah-langkah perhitungan.</p>
+      <div class="hero-btns">
+        <a href="#materi" class="btn-primary">
+          <i class="fa-solid fa-book-open"></i> Pelajari Materi
+        </a>
+        <a href="#kalkulator" class="btn-secondary">
+          <i class="fa-solid fa-calculator"></i> Coba Kalkulator
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual fade-in-delay">
+      <div class="hero-card">
+        <div class="hc-label">Contoh Perhitungan</div>
+        <div class="hc-equation">23 mod 5 = <span class="hc-result">3</span></div>
+        <div class="hc-step">23 = 5 × 4 + <span class="hc-rem">3</span></div>
+      </div>
+      <div class="float-chip chip-a">6 mod 8 = 6</div>
+      <div class="float-chip chip-b">27 mod 3 = 0</div>
+    </div>
+  </section>
+
+  <!-- ========== MATERI ========== -->
+  <section id="materi">
+    <div class="section-inner">
+      <div class="section-header fade-in">
+        <span class="section-tag">Materi</span>
+        <h2 class="section-title">Aritmetika <span>Modulo</span></h2>
+        <p class="section-sub">Pelajari konsep lengkap operasi modulo dari pengertian dasar hingga bilangan negatif.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- Card 1: Pengertian -->
+        <div class="materi-card fade-in">
+          <div class="card-icon"><i class="fa-solid fa-circle-info"></i></div>
+          <h3>Pengertian Modulo</h3>
+          <p>Modulo adalah operasi matematika yang menghasilkan <strong>sisa pembagian</strong> dari dua bilangan bulat.</p>
+          <div class="math-block">
+            <div class="mb-main">a mod m = sisa pembagian a oleh m</div>
+          </div>
+          <p>Ditulis sebagai <code>a mod m</code>, operasi ini mengembalikan nilai sisa ketika bilangan <em>a</em> dibagi dengan modulus <em>m</em>.</p>
+        </div>
+
+        <!-- Card 2: Rumus Dasar -->
+        <div class="materi-card fade-in">
+          <div class="card-icon"><i class="fa-solid fa-superscript"></i></div>
+          <h3>Rumus Dasar</h3>
+          <p>Setiap bilangan bulat <strong>a</strong> dapat dinyatakan dalam bentuk persamaan berikut:</p>
+          <div class="math-block">
+            <div class="mb-main">a = m × q + r</div>
+            <div class="mb-cond">dengan syarat: 0 ≤ r &lt; m</div>
+          </div>
+          <ul class="var-list">
+            <li><code>a</code> — bilangan yang dibagi</li>
+            <li><code>m</code> — modulus (pembagi)</li>
+            <li><code>q</code> — hasil bagi bulat (quotient)</li>
+            <li><code>r</code> — sisa (remainder / hasil modulo)</li>
+          </ul>
+        </div>
+
+        <!-- Card 3: Contoh -->
+        <div class="materi-card fade-in">
+          <div class="card-icon"><i class="fa-solid fa-list-check"></i></div>
+          <h3>Contoh Perhitungan</h3>
+          <p>Berikut beberapa contoh operasi modulo dengan penjelasan singkat:</p>
+          <div class="example-grid">
+            <div class="example-chip">
+              <div class="ex-eq">23 mod 5</div>
+              <div class="ex-res">= 3</div>
+              <div class="ex-why">23 = 5×4 + 3</div>
+            </div>
+            <div class="example-chip">
+              <div class="ex-eq">27 mod 3</div>
+              <div class="ex-res">= 0</div>
+              <div class="ex-why">27 = 3×9 + 0</div>
+            </div>
+            <div class="example-chip">
+              <div class="ex-eq">6 mod 8</div>
+              <div class="ex-res">= 6</div>
+              <div class="ex-why">6 = 8×0 + 6</div>
+            </div>
+          </div>
+          <div class="info-box">
+            <i class="fa-solid fa-lightbulb"></i>
+            Jika <strong>a &lt; m</strong>, maka hasil modulo adalah <strong>a</strong> itu sendiri.
+          </div>
+        </div>
+
+        <!-- Card 4: Bilangan Negatif -->
+        <div class="materi-card fade-in">
+          <div class="card-icon"><i class="fa-solid fa-minus-circle"></i></div>
+          <h3>Modulo Bilangan Negatif</h3>
+          <p>Untuk bilangan negatif, hasil modulo <strong>selalu non-negatif</strong>. Gunakan definisi matematis:</p>
+          <div class="math-block">
+            <div class="mb-main">-41 mod 9 = 4</div>
+            <div class="mb-cond">-41 = 9 × (-5) + 4</div>
+          </div>
+          <div class="steps-list">
+            <div class="step-item">
+              <span class="step-num">1</span>
+              <span>Bagi −41 dengan 9: −41 ÷ 9 = −4.55…</span>
+            </div>
+            <div class="step-item">
+              <span class="step-num">2</span>
+              <span>Bulatkan ke bawah: q = −5</span>
+            </div>
+            <div class="step-item">
+              <span class="step-num">3</span>
+              <span>Hitung sisa: −41 − (9 × −5) = −41 + 45 = <strong>4</strong></span>
+            </div>
+          </div>
+          <div class="warn-box">
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            Hasil modulo <strong>selalu berada di rentang 0 ≤ r &lt; m</strong>, meski bilangan asalnya negatif.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== KALKULATOR ========== -->
+  <section id="kalkulator" class="section-alt">
+    <div class="section-inner">
+      <div class="section-header fade-in">
+        <span class="section-tag">Kalkulator</span>
+        <h2 class="section-title">Modulo <span>Calculator</span></h2>
+        <p class="section-sub">Masukkan bilangan dan modulus, lalu lihat hasil beserta langkah-langkah perhitungannya.</p>
+      </div>
+
+      <div class="calc-wrapper fade-in">
+        <div class="calc-card">
+          <div class="calc-inputs">
+            <div class="input-group">
+              <label for="inputA">Bilangan (a)</label>
+              <input type="number" id="inputA" placeholder="Contoh: 23" autocomplete="off">
+            </div>
+            <div class="input-divider">
+              <span>mod</span>
+            </div>
+            <div class="input-group">
+              <label for="inputM">Modulus (m)</label>
+              <input type="number" id="inputM" placeholder="Contoh: 5" autocomplete="off">
+            </div>
+          </div>
+
+          <button class="btn-calc" id="btnHitung" onclick="hitungModulo()">
+            <i class="fa-solid fa-equals"></i> Hitung
+          </button>
+
+          <div class="calc-result" id="calcResult">
+            <div class="result-main">
+              <div class="result-label">Hasil</div>
+              <div class="result-value" id="resultValue">–</div>
+              <div class="result-equation" id="resultEquation"></div>
+            </div>
+            <div class="result-steps" id="resultSteps"></div>
+          </div>
+
+          <div class="calc-error" id="calcError"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="nav-logo">T</div>
+        <span class="nav-name">TioAdr<span>MATH</span></span>
+      </div>
+      <p class="footer-tagline">Media Pembelajaran Aritmetika Modulo</p>
+      <p class="footer-copy">© 2025 TioAdrMATH</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
